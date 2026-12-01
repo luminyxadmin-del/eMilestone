@@ -32,7 +32,7 @@ export const site = {
     x: 'https://x.com/milestonesexec',
   },
   logoUrl:
-    'https://res.cloudinary.com/dtg3lepr4/image/upload/v1795692769/Emilestones_Final_logo_e7gwq3.png',
+    'https://res.cloudinary.com/dtg3lepr4/image/upload/v1796116114/Emilestones_Final_logo_1_ghrsrm.png',
   logoOnDarkUrl:
     'https://res.cloudinary.com/dtg3lepr4/image/upload/v1795796326/Emilestones_Final_logo-_white_yq0a25.png',
   heroBannerUrl:
